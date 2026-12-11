@@ -6,33 +6,177 @@
 <title>Fretta Privacy Policy</title>
 <style>
 body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color:#1c1c19;background:#fcf9f4;line-height:1.55}
-h1,h2{color:#315369} a{color:#4a6b82}
+h1,h2,h3{color:#315369} a{color:#4a6b82}
 </style>
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p>Last updated: December 10, 2026</p>
-<p>Fretta is an offline-first iOS practice log for guitar fingerings, chord switches, and string buzz notes. This policy describes how the app handles information on your device.</p>
-<h2>Data We Store</h2>
+<p>Last updated: December 11, 2026</p>
+<p>This Privacy Policy explains how Fretta handles information when you use the iPhone app. Fretta is a local guitar practice notebook. It helps you record chord shapes, chord changes, accidental string buzzes, and practice snapshots. Please read the full path of each feature below. The sections describe what the screen does, what you can enter, and where that information goes.</p>
+<p>Fretta does not require a cloud account. It does not run its own server for practice records. It does not show ads, does not use advertising tracking, and does not ask for App Tracking Transparency permission.</p>
+
+<h2>1. Who this policy covers</h2>
+<p>This policy covers the Fretta iOS app, including the first guide screen, the four practice tabs, Settings, the Coin Store, and the legal pages opened inside the app. It also covers the public pages that the app loads for Privacy Policy, Terms of Use, and Support.</p>
+
+<h2>2. Information kept on this device</h2>
+<p>Fretta keeps the following information in the app on this iPhone:</p>
 <ul>
-<li>Practice records you create (instruments, shapes, switches, buzz notes, snapshots)</li>
-<li>Optional photos, voice notes, and dictated text you attach</li>
-<li>A local display name if you choose one on the guide login screen</li>
-<li>A local coin balance for consumable in-app purchases</li>
+<li>Display name and whether you continued as a guest or with a local display name.</li>
+<li>Whether the guide has been completed, so the app can open the practice tabs next time.</li>
+<li>Coin balance, including the welcome balance added on first launch and coins added after a confirmed purchase.</li>
+<li>Daily practice goal.</li>
+<li>Tuning marks for each open string.</li>
+<li>Pinned snapshot identifiers.</li>
+<li>Last metronome tempo used in Metronome Studio.</li>
+<li>Whether the notification permission prompt has already been shown.</li>
+<li>Whether the welcome coin balance has already been granted.</li>
+<li>Practice records created while the app is open, including instrument label, chord shapes, switch rounds, string sound notes, buzz summaries, snapshots, circle notes, likes, and journal notes.</li>
+<li>Photos you capture or choose, and text produced by dictation, while they are attached to the current note or snapshot.</li>
 </ul>
-<p>Records stay in the app sandbox on your device unless you export or share them yourself.</p>
-<h2>Permissions</h2>
+<p>The display name, guide state, coin balance, daily goal, tuning marks, pinned snapshots, metronome tempo, notification prompt flag, and welcome coin flag are stored in local app preferences on this device. Shape lists, switch rounds, string notes, snapshots, circle notes, and journal notes are held by the running app. They are removed when you delete local data. If the app is fully closed, records that were only kept for the current session may no longer appear.</p>
+
+<h2>3. Guide screen path</h2>
+<p>When the guide is not yet completed, Fretta opens the welcome screen first.</p>
 <ul>
-<li><strong>Camera</strong> — optional reference photos, requested only when you tap Camera</li>
-<li><strong>Photo Library</strong> — optional image picking, requested only when you choose photos</li>
-<li><strong>Microphone</strong> — optional voice notes, requested only when you tap Microphone</li>
-<li><strong>Speech Recognition</strong> — optional dictation for notes, requested only when used</li>
-<li><strong>Notifications &amp; Tracking</strong> — system prompts may appear once; Fretta does not send notifications or use advertising tracking</li>
+<li>Path: launch the app, then the guide screen.</li>
+<li>You may type a display name and tap Continue. The name is saved locally, and the profile is marked as signed in on this device. This is not a cloud login. No password is collected.</li>
+<li>You may tap Continue as Guest. The display name is saved as Guest, and the profile is marked as a guest profile.</li>
+<li>Terms of Use is on the left and Privacy Policy is on the right. Each button opens the matching page in an in-app web view.</li>
+<li>If the display name is empty, the app asks you to enter a name and does not continue.</li>
+<li>After Continue or Continue as Guest, the guide is marked complete and the Fingerings tab opens.</li>
 </ul>
-<h2>Purchases</h2>
-<p>Consumable coin packs are processed by Apple. We do not receive your full payment card details.</p>
-<h2>No Account Cloud</h2>
-<p>Fretta does not require a cloud account and does not operate a business backend for syncing private practice content.</p>
-<h2>Contact</h2>
-<p>Support: <a href="mailto:support@fretta.app">support@fretta.app</a></p>
-</body></html>
+
+<h2>4. Notification prompt path</h2>
+<p>After the guide, when the main tabs first appear, Fretta asks iOS for notification permission once. The app records that this prompt was shown. Fretta does not schedule notifications, does not send practice reminders, and does not use a notification delegate. You can allow or deny the system prompt. The choice stays with iOS Settings.</p>
+
+<h2>5. Fingerings path</h2>
+<p>The Fingerings tab is the starting practice list.</p>
+<ul>
+<li>Path: Fingerings tab.</li>
+<li>The screen shows the active instrument label, a featured shape, chord diagrams, and saved shapes.</li>
+<li>You can switch the active instrument view from the instrument card. The selected instrument label stays in the current session.</li>
+<li>Chord Lab lets you tap a string state. The displayed fingering changes on screen.</li>
+<li>You can save a custom shape. The shape name and string states are added to the local shape list for this session.</li>
+<li>A delete control on a shape card removes that shape from the local list.</li>
+<li>Practice This opens Shape Practice. You can start and stop a timer, mark fingers that feel steady, change the displayed root, and save a practice note. The saved note is kept in the local journal for this session.</li>
+<li>Tuning Board opens from Fingerings. For each string you can mark Flat, In Tune, or Sharp. Saved marks are stored in local preferences. Clear All Marks removes those marks.</li>
+<li>Capo Map opens from Fingerings. It shows capo, shape, and tuning positions. Saving a map note writes that note to the local journal for this session.</li>
+<li>Tone Lab can be started from Fingerings. It asks you to confirm spending 40 coins. If the balance is too low, the app says more coins are needed and does not start the drill. If you confirm and the balance is enough, 40 coins are subtracted locally. Hits build a streak, and a clean lab note is saved to the local string notes.</li>
+</ul>
+
+<h2>6. Switches path</h2>
+<p>The Switches tab records chord changes.</p>
+<ul>
+<li>Path: Switches tab.</li>
+<li>The screen shows a transition tip, practice rounds, completion state, and local notes.</li>
+<li>Next Tip changes the tip shown on screen. It does not send the tip anywhere.</li>
+<li>You can filter rounds, mark a round completed, retry a stopped round, review an unchecked round, and log a string sound for a round.</li>
+<li>A delete control on a round card removes that switch from the local list.</li>
+<li>A new round stores the starting shape, the target shape, the round number, the completion state, and a short summary.</li>
+<li>Metronome Studio opens from Switches. You can set tempo, pulse, tap tempo, and accent. The tempo is saved in local preferences.</li>
+<li>Transition Challenge opens from Switches. You work through chord pairs. The result is saved as a local switch round, marked completed or stopped.</li>
+</ul>
+
+<h2>7. Buzzes path</h2>
+<p>The Buzzes tab reviews accidental string sound.</p>
+<ul>
+<li>Path: Buzzes tab.</li>
+<li>The 6-String Heat Map shows each string and which string needs focus.</li>
+<li>You can select a string and mark the selected string checked.</li>
+<li>String Review lets you mark each string clean, buzzing, or quiet, then save the marks. Each saved mark becomes a local string note.</li>
+<li>Mute Drill asks you to tap the named string. The result is saved as a local string note and journal note.</li>
+<li>String Echo Stage lets you start an echo, shuffle the glowing string, and keep an encore. Score and combo stay on the screen during the drill.</li>
+<li>Tone Lab can also be opened from Buzzes. The same 40 coin confirmation applies, and a saved lab note stays in the local string notes.</li>
+<li>A delete control on a sound card removes that string note from the local list.</li>
+</ul>
+
+<h2>8. Snapshots path</h2>
+<p>The Snapshots tab keeps practice freezes and local circle notes.</p>
+<ul>
+<li>Path: Snapshots tab.</li>
+<li>A carousel shows practice images and captions already included in the app.</li>
+<li>Open Snapshot Board shows saved snapshots. You can pin a snapshot, sort newest or oldest, and show only pinned snapshots. Pin state is stored in local preferences.</li>
+<li>Snapshot Studio lets you capture a grip or mood, stamp a technique, and dictate a note.</li>
+<li>Camera opens only after you tap Camera. If the camera is unavailable, such as on a simulator, the app opens the photo library instead.</li>
+<li>Photo Library opens only after you tap the photo button. You choose one image.</li>
+<li>Microphone and speech recognition open only after you tap the dictation control. Spoken words are turned into text and added to the current note. Partial text can appear while you speak. Dictation stops after a pause, when you tap again, or after a short time limit.</li>
+<li>Saving a studio note creates a local snapshot with the title, instrument label, and tags.</li>
+<li>You can revise or delete a snapshot from the list.</li>
+<li>Local circle notes show an author name taken from your display name, the note text, and a like count. Likes stay in the current session. A delete control removes a circle note.</li>
+<li>You can add a circle note from Snapshots. The note stays in the local list for this session. It is not published to other people by Fretta.</li>
+<li>Circle Card asks you to confirm spending 25 coins. If the balance is too low, the card is not made. If you confirm, 25 coins are subtracted, and the app draws a card from the latest snapshot and your display name. You can then open the system share sheet and choose whether to keep or send the image. Sharing happens only if you choose a destination.</li>
+</ul>
+
+<h2>9. Settings path</h2>
+<p>Settings opens from the gear button on the practice tabs.</p>
+<ul>
+<li>Path: any practice tab, then the gear button, then Settings.</li>
+<li>Profile shows the display name and whether the local profile is Guest or signed in locally.</li>
+<li>Daily Practice Goal can be lowered or raised. The goal is stored in local preferences and compared with the number of rounds currently listed.</li>
+<li>Permissions lists Camera, Microphone, Photo Library, Speech, and Notifications, with the moment each one is requested.</li>
+<li>Coin Store opens the purchase screen.</li>
+<li>Privacy Policy and Terms of Use open the matching pages in the in-app web view.</li>
+<li>Export Local Data prepares a text summary of the instrument, shape names, and switch rounds, plus the device time zone, and opens the system share sheet. The file leaves the app only if you choose a share destination.</li>
+<li>Support opens the Support page in the in-app web view.</li>
+<li>Sign Out resets the profile to Guest, marks the guide as not completed, and returns to the guide screen. It does not delete the coin balance by itself.</li>
+<li>Delete Local Data asks for confirmation. After you confirm, it removes practice records, circle notes, journal notes, the profile, the coin balance, pinned snapshots, the daily goal, tuning marks, the metronome tempo, the welcome coin flag, and the notification prompt flag, then returns to the guide.</li>
+</ul>
+
+<h2>10. Coin Store path</h2>
+<p>The Coin Store can be opened from the coin balance button or from Settings, then Coin Store.</p>
+<ul>
+<li>Path: coin balance button, or Settings, then Coin Store.</li>
+<li>The screen shows the current balance and the consumable packs.</li>
+<li>Packs and prices are 100 for $0.99, 350 for $2.99, 600 for $4.99, 1200 for $9.99, 2600 for $19.99, 4000 for $29.99, 7000 for $49.99, and 15000 for $99.99.</li>
+<li>Tapping a pack starts an Apple purchase. Apple processes payment. Fretta does not receive your full payment card number.</li>
+<li>Coins are added to the local balance only after Apple confirms the purchase. A cancelled, pending, failed, or unavailable purchase does not add coins.</li>
+<li>If a pack is not available from the store, the app says so and does not add coins.</li>
+<li>Coins are used only for Tone Lab, which costs 40 coins, and Circle Card, which costs 25 coins. Other practice tools do not spend coins.</li>
+<li>There is no restore purchase button. Consumable packs are not restored by Fretta.</li>
+</ul>
+
+<h2>11. Permissions and when they are requested</h2>
+<ul>
+<li>Camera: requested when you tap Camera to attach an optional photo. The photo is used for the current record on this device.</li>
+<li>Photo Library: requested when you choose a photo from the library. Only the image you select is used.</li>
+<li>Microphone: requested when you start dictation for an optional practice note.</li>
+<li>Speech Recognition: requested when you start dictation, after microphone access. Spoken audio is used to produce the note text. When the device supports on-device recognition, Fretta asks for on-device recognition.</li>
+<li>Notifications: the system prompt may appear once after the guide. Fretta does not send notifications.</li>
+</ul>
+<p>If a permission is denied, you can continue with the parts of the app that do not need that permission. You can change permission choices later in iOS Settings.</p>
+
+<h2>12. Network use</h2>
+<ul>
+<li>Privacy Policy, Terms of Use, and Support are loaded from the Fretta legal pages when you open those screens. The page request goes to the hosting site so the page can be displayed.</li>
+<li>Purchases contact Apple so the App Store can show products and complete payment.</li>
+<li>Speech recognition may use Apple speech services when on-device recognition is not used.</li>
+<li>Opening a share sheet lets iOS or the destination you choose handle the export or Circle Card image.</li>
+</ul>
+<p>Fretta does not upload practice photos, dictated notes, or the local practice list to a Fretta account server, because the app does not provide that account server.</p>
+
+<h2>13. Sharing and export</h2>
+<p>Practice content stays in the app unless you export or share it. Export Local Data and Circle Card both use the system share sheet. A copy you save or send is outside Fretta after you complete that share. Deleting local data does not delete copies you already exported or sent.</p>
+
+<h2>14. Retention and deletion</h2>
+<p>Local preferences remain on this device until you delete local data or delete the app. Sign Out returns you to the guide and resets the display name to Guest. Delete Local Data removes the items listed in the Settings path after you confirm. Uninstalling the app removes app data that iOS keeps for Fretta on this device. Device backups managed by Apple or by you may still contain app data according to your backup settings.</p>
+
+<h2>15. Children</h2>
+<p>Fretta is a practice notebook and is not directed at children under 13. The app does not knowingly collect personal information from children under 13.</p>
+
+<h2>16. Your choices</h2>
+<ul>
+<li>Use Guest mode instead of entering a display name.</li>
+<li>Decline camera, photo, microphone, speech, or notification permission.</li>
+<li>Export the local summary before deleting data.</li>
+<li>Sign out to return to the guide.</li>
+<li>Delete local data from Settings.</li>
+<li>Cancel a purchase before Apple confirms it.</li>
+</ul>
+
+<h2>17. Changes</h2>
+<p>If this policy changes, the updated text will appear on this page with a new date.</p>
+
+<h2>18. Contact</h2>
+<p>Questions about this policy can be sent to <a href="mailto:support@fretta.app">support@fretta.app</a>. The Support page is <a href="https://fretta23.github.io/fretta-legal/support.html">https://fretta23.github.io/fretta-legal/support.html</a>.</p>
+</body>
+</html>
